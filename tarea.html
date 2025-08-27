@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Kardex - UAM Azcapotzalco</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #fff;
+    }
+
+    /* Encabezado */
+    header {
+      background: #000;
+      color: white;
+      padding: 10px;
+      font-size: 16px;
+    }
+    header img {
+      height: 45px;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+    /* Contenedor general */
+    .container {
+      display: flex;
+    }
+
+    /* Menú lateral */
+    aside {
+      width: 250px;
+      background: #f4f4f4;
+      border-right: 1px solid #aaa;
+      padding: 0;
+    }
+    aside h2 {
+      background: #d32f2f;
+      color: white;
+      margin: 0;
+      padding: 15px;
+      font-size: 22px;
+      text-align: center;
+    }
+    aside p {
+      background: #e6e6e6;
+      margin: 0;
+      padding: 10px;
+      font-weight: bold;
+      text-align: center;
+    }
+    aside ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    aside ul li {
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    aside ul li:hover {
+      background: #ddd;
+    }
+
+    /* Contenido principal */
+    main {
+      flex: 1;
+      padding: 20px;
+    }
+    .kardex-title {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    .ordenamiento {
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+    .ordenamiento button {
+      background: #d9d9d9;
+      border: 1px solid #999;
+      padding: 4px 10px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    .ordenamiento button:hover {
+      background: #c2c2c2;
+    }
+
+    /* Tabla estilo UAM */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table th, table td {
+      border: 1px solid #6b8fb5;
+      padding: 6px;
+      text-align: center;
+    }
+    table th {
+      background: #d9e8f7;
+      font-weight: bold;
+    }
+    table tr:nth-child(even) {
+      background: #f8f8f8;
+    }
+
+    /* Footer */
+    footer {
+      font-size: 11px;
+      color: #333;
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ccc;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://images.seeklogo.com/logo-png/22/3/uam-logo-png_seeklogo-226341.png" alt="UAM Logo">
+    Módulo de Información Escolar de Alumnos de Licenciatura - Subsistema de Administración Escolar
+  </header>
+
+  <div class="container">
+    <!-- Menú lateral -->
+    <aside>
+      <h2>Azcapotzalco</h2>
+      <p>Cuenta: 2243040639</p>
+      <ul>
+        <li>Avisos</li>
+        <li>Kardex</li>
+        <li>Pagos</li>
+        <li>Calificaciones / UEA</li>
+        <li>Horario / UEA</li>
+        <li>Cartas</li>
+        <li>Información Personal</li>
+        <li>Información Académica</li>
+        <li>Consulta de Boligrama</li>
+        <li>Registro de Documentos Nuevo Ingreso</li>
+        <li>Constancias</li>
+        <li>Hoja de Inscripción</li>
+        <li>Cambiar Contraseña</li>
+        <li>Terminar Sesión</li>
+      </ul>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main>
+      <div class="kardex-title">Kardex</div>
+      <div class="ordenamiento">
+        ORDENAMIENTO:
+        <input type="radio" name="orden" checked> Por UEA
+        <input type="radio" name="orden"> Por Trimestre
+        <button>Todo Kardex</button>
+      </div>
+
+      <!-- Tabla -->
+      <table>
+        <thead>
+          <tr>
+            <th>Registro</th>
+            <th>UEA</th>
+            <th>Nombre de la UEA</th>
+            <th>Trimestre</th>
+            <th>Tipo Eval.</th>
+            <th>Calificación</th>
+            <th>No. de Acta</th>
+            <th>Créditos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>1113068</td><td>LABORATORIO DE REACCIONES QUIMICAS</td><td>24O</td><td>GLO</td><td>B</td><td>224184933</td><td>3</td></tr>
+          <tr><td>2</td><td>1110037</td><td>INTRODUCCION A LA INGENIERIA</td><td>24O</td><td>GLO</td><td>MB</td><td>224110018</td><td>6</td></tr>
+          <tr><td>3</td><td>1110078</td><td>INTRODUCCION A LA FISICA</td><td>24O</td><td>GLO</td><td>MB</td><td>224160206</td><td>9</td></tr>
+          <tr><td>5</td><td>1111003</td><td>COMPLEMENTOS DE MATEMATICAS</td><td>24O</td><td>GLO</td><td>B</td><td>224169528</td><td>6</td></tr>
+          <tr><td>6</td><td>1112040</td><td>INTRODUCCION AL CALCULO</td><td>24O</td><td>GLO</td><td>B</td><td>224193725</td><td>11</td></tr>
+          <tr><td>8</td><td>1111093</td><td>CINEMATICA Y DINAMICA DE PARTICULAS</td><td>26I</td><td>GLO</td><td>B</td><td>225104456</td><td>11</td></tr>
+          <tr><td>9</td><td>1112034</td><td>CALCULO DIFERENCIAL</td><td>26I</td><td>GLO</td><td>B</td><td>225103079</td><td>9</td></tr>
+          <tr><td>10</td><td>1113048</td><td>ESTRUCTURA ATOMICA Y ENLACE QUIMICO</td><td>26I</td><td>GLO</td><td>B</td><td>225104745</td><td>9</td></tr>
+          <tr><td>11</td><td>1134042</td><td>ESTATICA</td><td>26I</td><td>GLO</td><td>S</td><td>225103022</td><td>9</td></tr>
+          <tr><td>12</td><td>1111061</td><td>DINAMICA DEL CUERPO RIGIDO</td><td>25P</td><td>GLO</td><td>B</td><td>225139022</td><td>9</td></tr>
+          <tr><td>13</td><td>1115088</td><td>PROGRAMACION ESTRUCTURADA</td><td>25P</td><td>GLO</td><td>B</td><td>225103052</td><td>7</td></tr>
+          <tr><td>14</td><td>1111022</td><td>LABORATORIO DE MOVIMIENTO DE UNA PARTICULA</td><td>25P</td><td>GLO</td><td>B</td><td>225145303</td><td>3</td></tr>
+          <tr><td>15</td><td>1112020</td><td>CALCULO INTEGRAL</td><td>25P</td><td>GLO</td><td>B</td><td>225134026</td><td>9</td></tr>
+          <tr><td>16</td><td>1113046</td><td>TERMODINAMICA</td><td>25P</td><td>GLO</td><td>MB</td><td>225135115</td><td>6</td></tr>
+          <tr><td>17</td><td>1113086</td><td>ESTRUCTURA Y PROPIEDADES DE LOS MATERIALES EN INGENIERIA</td><td>25P</td><td>GLO</td><td>B</td><td>225136872</td><td>6</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+
+  <footer>
+    Coordinación de Sistemas Escolares • secse@correo.azc.uam.mx • Tecnologías de la Información - DDSAE
+  </footer>
+
+</body>
+</html>
